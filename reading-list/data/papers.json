@@ -921,6 +921,96 @@
       "ranking_key": "349ecbeff6fab4a86173397b4a3acfbc60ff90054ce825afb6519041e26b356b"
     },
     {
+      "id": "2612.12014",
+      "url": "https://arxiv.org/abs/2612.12014",
+      "title": "Model based clustering of incomplete functional data",
+      "abstract": "Missing values occur in many real-world functional data. Here, we extend the funHDDC clustering method to accommodate data sets with values missing at random. We define a family of latent mixture models and perform imputation and maximum-likelihood estimation simultaneously. We develop an Expectation Maximization algorithm for parameter estimation. We illustrate the performance of the proposed method for simulated data, gene expression data, and Canadian weather data.",
+      "authors": "Cristina Anton, Valeria Cardona Vel\\'asquez, Mariana Sandoval Garz\\'on",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 2.5,
+        "rule_score": 2.5,
+        "method": "rules",
+        "keywords": [
+          "functional data"
+        ],
+        "preferred_authors": [],
+        "topics": [
+          "Functional data and local sparsity"
+        ],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: Functional data and local sparsity; keyword matches: 1; preferred authors: 0."
+      },
+      "ranking_key": "313497b356a0e56d5415f8dd6527fbaf0074324a32b56f694a76e460cd8ec353"
+    },
+    {
+      "id": "2612.12798",
+      "url": "https://arxiv.org/abs/2612.12798",
+      "title": "Component-specific variable selection in restaurant survival analysis using a penalized finite mixture of accelerated failure-time models",
+      "abstract": "Understanding the factors associated with the early-stage survival of restaurants is important for small-business sustainability and the management of local commercial districts. This study examines how establishment-level characteristics and neighborhood conditions are associated with restaurant operating duration in Busan, South Korea. We construct a right-censored dataset of 5,773 restaurants that opened during 2021--2022, with follow-up until June 30, 2025, by linking administrative records with neighborhood-level variables. To account for latent heterogeneity, we employ a penalized finite mixture of accelerated failure-time models that allows component-specific variable selection. The three-component model selected under the smoothly clipped absolute deviation (SCAD) penalty exhibits nested active sets across the latent components. Business size is positively associated with operating duration in two components, with a substantially stronger association in one component. Several neighborhood characteristics that are not statistically significant in the conventional Cox regression are selected in the component with the highest observed closure proportion. These findings highlight heterogeneous patterns of covariate associations with restaurant survival that may be obscured by a common regression structure.",
+      "authors": "Junho Ahn, Byungji Choi, Sangkon Oh",
+      "categories": [
+        "stat.AP"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 2.5,
+        "rule_score": 2.5,
+        "method": "rules",
+        "keywords": [
+          "variable selection"
+        ],
+        "preferred_authors": [],
+        "topics": [
+          "Sparsity and model selection"
+        ],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: Sparsity and model selection; keyword matches: 1; preferred authors: 0."
+      },
+      "ranking_key": "05d4d9499a2965c08ae341905b7d0ef6438d6d4de741979d69963a9814022717"
+    },
+    {
+      "id": "2612.13432",
+      "url": "https://arxiv.org/abs/2612.13432",
+      "title": "From theoretical to practical identifiability in autoregressive state-space models",
+      "abstract": "Discrete-time stochastic state-space models are commonly used to represent imperfectly observed dynamics, such as those of population sizes or animal movement trajectories. However, several studies have reported estimation issues when fitting state-space models to simulated or real data, even in the simplest models and for substantial sample sizes. Formal identifiability analyses suggest theoretical identifiability for most parameters instead. In this paper, we investigate this apparent paradox. We focus on univariate and two-dimensional linear autoregressive models of order one, observed with gaussian error. While both models are theoretically identifiable almost everywhere in the parameter space, we show through simulation studies and formal identifiability evaluation that parameter estimation remains impossible at specific points in parameter space under stationary settings, which then generates practical non-identifiability around these points as observed by previous studies. But the situation is less dire than suggested by the stationary regime: we show that time series including a transient phase help parameter estimation, in particular for these problematic points in parameter space. We motivate these models by a population dynamics case study of counts of two ungulate species in the Central Italian Alps, which include, as do many ecological surveys, a transient phase at the start of the observed dynamics and potential interaction between species.",
+      "authors": "Julien Gibaud, Fr\\'ed\\'eric Barraquand",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 2.5,
+        "rule_score": 2.5,
+        "method": "rules",
+        "keywords": [
+          "state-space"
+        ],
+        "preferred_authors": [],
+        "topics": [
+          "Dynamic and spatial models"
+        ],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: Dynamic and spatial models; keyword matches: 1; preferred authors: 0."
+      },
+      "ranking_key": "42601d2f08d01a9751e3c0e9367abeb1a58685d7e029ca7b315ed5cd0361fcdc"
+    },
+    {
       "id": "2612.02763",
       "url": "https://arxiv.org/abs/2612.02763",
       "title": "Structural Approximations for Multivariate Locally Stationary Time Series with Applications to Seizure Detection in Multichannel EEG",
@@ -1825,6 +1915,148 @@
         "reason": "Matched topics: Variational inference and Bayesian computation; keyword matches: 0; preferred authors: 0."
       },
       "ranking_key": "166b1e88eb54d4aba2c604b82ecc6bdca46e1b9459907f05bf0fe9cbaef11bad"
+    },
+    {
+      "id": "2612.12075",
+      "url": "https://arxiv.org/abs/2612.12075",
+      "title": "Regularized Principal Component Analysis for Multivariate Two-way Hybrid Data",
+      "abstract": "Modern scientific studies collect multiple types of measurements on a common set of subjects. Some variables are functional, observed as curves or images over an ordered domain such as time, space, or frequency. Others are non-functional, consisting of scalar or vector measurements. We refer to data sets that combine these measurement types as hybrid data. Such data arise in many areas, including neuroscience, environmental monitoring, and engineering. These different types of measurements are often analyzed separately, although important patterns may be shared across them. This paper proposes a unified approach for summarizing hybrid data using a small number of interpretable components. The method is designed for settings where the data may contain smooth patterns, inactive regions, or irrelevant variables. The framework allows different penalties to be assigned to different data blocks, so that regularization reflects the structure and scientific role of each measurement type. The method can also use structure in both directions of the data matrix, when rows and columns have meaningful ordering. We develop a practical estimation algorithm and data-driven rules for tuning parameters. Simulation studies and a real data application show that combining different penalties improves reconstruction accuracy and produces more stable components in two-way hybrid data.",
+      "authors": "Mobina Pourmoshir, Mehdi Maadooliat",
+      "categories": [
+        "stat.CO",
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 2.0,
+        "rule_score": 2.0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [
+          "Sparsity and model selection"
+        ],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: Sparsity and model selection; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "4e001aed3830eb5529cc1a2cafe8bbc5d7df1721f7c2cbe604fdcc30f520d025"
+    },
+    {
+      "id": "2612.12417",
+      "url": "https://arxiv.org/abs/2612.12417",
+      "title": "Scalable Estimation and Inference for Feature-Distributed High-Dimensional Data",
+      "abstract": "Distributed learning is widely used to analyze large-scale data. Most existing methods assume sample-distributed data, where each machine stores a subset of observations with all covariates. In many high-dimensional studies, however, different blocks of features measured on the same $n$ units are collected and stored separately. This feature-distributed setting differs fundamentally from conventional distributed learning because no machine observes a complete covariate vector or has access to the global regression model. We develop a unified framework for estimation and inference in feature-distributed high-dimensional linear regression. The key idea is to shift globally coupled computations from the feature space to the shared sample space. Building on this principle, we construct a distributed lasso algorithm with support restriction and a sample-dimensional debiasing procedure. The proposed methods achieve optimal estimation rates and valid simultaneous testing. Moreover, we establish matching upper and lower bounds on expected total bit communication across $D$ machines, showing that the minimax order is $Dn\\log n$ for both estimation and each debiasing score at the required statistical precision. Simulations and a large-scale eQTL analysis illustrate the finite-sample performance and scalability of our framework.",
+      "authors": "Ziyuan Chen, Wei Zhang",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 2.0,
+        "rule_score": 2.0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [
+          "Sparsity and model selection"
+        ],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: Sparsity and model selection; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "339d2090c2aab1efcb9c7548d12e3b827095dcebd44a2de300ee46ebd66ae27b"
+    },
+    {
+      "id": "2612.12478",
+      "url": "https://arxiv.org/abs/2612.12478",
+      "title": "Doubly robust inference for the quantile treatment effect under unmeasured confounding",
+      "abstract": "We study estimation and inference for the quantile treatment effect under unmeasured confounding. The identification is through a conditional moment restriction, which covers the nonparametric instrumental variable and proximal causal inference settings. The primary nuisance solves an ill-posed inverse problem indexed by the outcome threshold and need not be unique. Without completeness, a source condition point identifies the counterfactual distribution function through a minimum-norm dual nuisance. Our proposed doubly robust estimator solves a Neyman orthogonal estimating equation in which the primary nuisance is fitted at a preliminary quantile estimate obtained by three-way cross-fitting. The bias of the estimating equation is bilinear in the two nuisance errors at any such evaluation point. The estimator is therefore consistent if the limiting dual nuisance solves the adjoint equation. If the primary nuisance is correct, a misspecified dual nuisance only introduces bias at second order. Intervals and uniform bands are obtained through inverting the estimating equation and need no estimate of the counterfactual density. We establish $\\sqrt n$ weak convergence of the quantile process and asymptotically exact coverage of the intervals and bands for each counterfactual quantile.",
+      "authors": "Xiangnan Feng, Zhongyi Zhu, Xinyuan Chen",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 2.0,
+        "rule_score": 2.0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [
+          "Quantile and distributional regression"
+        ],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: Quantile and distributional regression; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "3a19425c18172a6233afb3902bfbdbfa28dfbfd9d4a1f235688e166016db633e"
+    },
+    {
+      "id": "2612.13151",
+      "url": "https://arxiv.org/abs/2612.13151",
+      "title": "Exclusive Lasso: A network diffusion perspective",
+      "abstract": "The exclusive Lasso is a sparsity-inducing method that promotes coordinatewise sparsity within groups, rather than sparsity in the number of active groups. We develop a graph-diffusion formulation of the exclusive Lasso for structured predictors, in which the groups arise as the connected components of a weighted predictor graph. By diffusing coefficient magnitudes and suitably normalizing the resulting heat-kernel averages, we construct a convex penalty that interpolates between Euclidean-norm regularization and the exclusive Lasso, recovering the latter in the long-time limit. This formulation incorporates the geometry of the graph Laplacian directly into the penalty, allowing relationships among predictors within each group to influence regularization at finite diffusion times. For general convex and differentiable loss functions, we derive estimation and prediction guarantees by combining objective approximation with a localized curvature analysis. Our analysis also extends the existing statistical theory for the ordinary exclusive Lasso by establishing high-probability bounds under independent sub-Gaussian designs, allowing for unbounded predictors and improving upon the earlier error bounds. To give concrete examples, we specialize our general results to linear regression with Gaussian noise and to logistic regression. We further consider several notions of recovery, including signed-support recovery, active-group identification, and within-group representative selection, and establish sufficient conditions under which each can be achieved through thresholding and ranking. These results quantify the statistical effects of finite diffusion and provide a unified framework for analyzing exclusive regularization across a broad class of loss functions.",
+      "authors": "Clarence Chew, Subhro Ghosh, Samriddha Lahiry, Soumendu Sundar Mukherjee, Kin Aun Tan",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 2.0,
+        "rule_score": 2.0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [
+          "Sparsity and model selection"
+        ],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: Sparsity and model selection; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "49ecf4b150c39cf0f8e878292e2a774a6608b299cc26b950c85cb6d09909f25e"
+    },
+    {
+      "id": "2612.13550",
+      "url": "https://arxiv.org/abs/2612.13550",
+      "title": "Do Investment Allocations Add Predictive Information About GDP Share Changes?",
+      "abstract": "This study investigates whether sectoral capital investment allocations provide additional predictive information about changes in Canadian provincial GDP shares. Using 170 province-year observations from 2008 to 2024, we fit multinomial logistic and linear LASSO models for the direction and magnitude of share changes, respectively, and construct a non-cooperative investment game between Alberta and Ontario. Temporal cross-validation and held-out evaluation show improved predictive losses relative to historical baselines, although directional classification remains weak (40% test accuracy). The magnitude model reduces cross-validation mean squared error by 9.41% relative to a GDP-lags-only model. All 17 annual games satisfy the numerical convergence criterion, but weak directional discrimination limits the interpretation of the resulting strategies. These findings suggest modest predictive value for investment allocations while highlighting the limitations of model-based strategic recommendations.",
+      "authors": "Stephanie Daniella Hernandez Prado, Ha Nguyen, Elena Yin, Yuning Bao",
+      "categories": [
+        "stat.AP",
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 2.0,
+        "rule_score": 2.0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [
+          "Sparsity and model selection"
+        ],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: Sparsity and model selection; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "548cf4ff6efe2c2690749a7c30b2d99dc871339324e00672cf7a7bd8bcf8a41f"
     },
     {
       "id": "2609.14500",
@@ -5532,10 +5764,931 @@
         "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
       },
       "ranking_key": "88b0c91d516d74bceab8902b04842ac0b353f4abff7f6e6c11720415e22976e8"
+    },
+    {
+      "id": "2612.11875",
+      "url": "https://arxiv.org/abs/2612.11875",
+      "title": "Uncertain about uncertainty? The use of propensity score weights in win ratio estimation",
+      "abstract": "Propensity-score weighting can be used to adjust win statistics for baseline covariate imbalance, but it remains unclear whether uncertainty from estimating the propensity score needs to be incorporated into variance estimation. Therefore, we compared formula-based inference with either fixed propensity scores estimated in the original sample or re-estimated them within each resample, under ATE, overlap, and ATT weighting. Simulations considered pooled and within-treatment-group resampling, proportional- and nonproportional-hazards scenarios, varying censoring rates, and a broad sample-size range. Under pooled resampling, Type I error remained close to the nominal 5% level. Formula-based and fixed-PS bootstrap standard errors were generally similar, whereas re-estimating the propensity score usually produced slightly smaller standard errors but was not always superior to others. In UDCA application, endpoints had a larger effect than propensity-score re-estimation, while in ACTG175, the fixed- and re-estimated-PS perturbation standard errors were nearly identical. Overall, the impact of propensity-score re-estimation on weighted win-statistic inference was limited and depended on settings, and should be considered together with sample size, resampling design, and endpoint structure.",
+      "authors": "Yixuan Liu, Roland A. Matsouaka",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "8347f38ae2d48942ede3f1035540843eeefdbafa69e5ca3e25a8f59078391d26"
+    },
+    {
+      "id": "2612.12017",
+      "url": "https://arxiv.org/abs/2612.12017",
+      "title": "High-dimensional Skew-Symmetric Laplace Approximations: sharper error bounds and a hyperbolic refinement",
+      "abstract": "The Laplace approximation is widely used when exact posterior inference is analytically intractable, but its Gaussian symmetry can limit its accuracy for asymmetric distributions. We sharpen the theoretical guarantees for a Skew-symmetric Laplace approximation by improving the dimensional dependence of its error bounds, introducing an effective dimension formulation, and explicitly tracking model-dependent quantities. We then propose the Skew-cosh Laplace approximation, which uses a hyperbolic correction to better capture regions of pronounced asymmetry and further improves approximation accuracy without requiring third-order tensor contractions during evaluation or sampling. Third-order tensors are used only during sampler construction to represent cubic envelope terms, rather than third derivatives of the log-posterior. We also establish Bernstein-von Mises type results for both approximations under model misspecification. A Bayesian linear inverse problem illustrates the role of effective dimension, while a challenging logistic regression study demonstrates the finite-sample advantages of the Skew-cosh Laplace approximation.",
+      "authors": "Alberto Peiretti, Miko{\\l}aj J. Kasprzak",
+      "categories": [
+        "stat.CO"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "d3193fb4afce3f18bf19d3f4511d3d59bd755012c019c457bf73d4bea6c99ec3"
+    },
+    {
+      "id": "2612.12088",
+      "url": "https://arxiv.org/abs/2612.12088",
+      "title": "A Parametric Bootstrap Sequential Test for Vaccine Efficacy Under Heteroscedastic Null Transformations",
+      "abstract": "Group-sequential trials are the standard framework for evaluating vaccine efficacy, where classical Wald or score Z-tests rely on large-sample normal calibration that degrades under allocation imbalance, sparse events, or a composite null with nuisance parameters. Building on recent work on studentized permutation testing in group-sequential designs (Xu et al., 2026), we study a parametric bootstrap calibration for the boundary efficacy null. The method uses the same boundary-null reparametrization and pathwise studentized statistic as the recent permutation approach, but generates the reference distribution from a Bernoulli model fitted under H0. This modest change is useful because the reparametrization generally makes the two transformed arms heteroscedastic: the permutation calibration is well behaved when this variance discrepancy is mild, but can inflate in finite samples at stringent efficacy thresholds. The parametric bootstrap instead resamples each arm from its corresponding heteroscedastic null distribution, improving calibration while preserving stage independence and the pathwise structure; a nonparametric within-arm variant is also developed and compared. We establish the asymptotic validity of the bootstrap test, including pathwise level control and power consistency. Simulation and a re-analysis of the Pfizer-BioNTech COVID-19 vaccine trial show that the parametric bootstrap matches the nominal level where the permutation, Wald, and score tests miscalibrate, while remaining competitive in power.",
+      "authors": "Lei Li, Long-Hao Xu, Tim Friede, Yuexiao Dong",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "8db5e036ada5518b86157cc70e53d7c9d051005d3d570052501911caa94aceef"
+    },
+    {
+      "id": "2612.12103",
+      "url": "https://arxiv.org/abs/2612.12103",
+      "title": "Severity, Tests, Confidence Intervals, and Power Intervals",
+      "abstract": "This article serves both as a primer on the severe testing framework of Deborah Mayo and as an extension of severity assessments using confidence procedures. Within statistical inference, severity captures the probative capacity of a test to rule out error: the more severe the test, the stronger the inferential warrant. The article grounds statistical severity in Popperian falsificationism and modus tollens as well as in the severity requirements established by Mayo, progressing from a priori to post hoc severity assessments to warrant either the rejection of a hypothesis or its retention, before advancing a full confidence procedure for research and practice that handles both seamlessly. This confidence procedure evaluates confidence intervals to warrant claims outside the interval and pairs them with power intervals to warrant claims inside it. Supported by textual, tabular, and graphical representations, this integrated approach allows for inferences drawn from either error reduction or statistical power, extending severity assessments across parametric and nonparametric distributions while aiding study planning.",
+      "authors": "Jose D. Perezgonzalez",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "204661d7d74d71499345fe03368b23582e6e3af82d8a9b8ad34843a25f40245a"
+    },
+    {
+      "id": "2612.12142",
+      "url": "https://arxiv.org/abs/2612.12142",
+      "title": "Manifold-Based Alignment and Integration of Multi-Batch High-Dimensional Noisy Data: A Diffusion Perspective",
+      "abstract": "We study the problem of aligning and integrating multiple independently sampled high-dimensional datasets that share a common latent manifold structure but are affected by batch-specific geometric distortions, sampling variation, and noise. We propose a diffusion-based multibatch alignment algorithm, {coined {\\em Manifold-based Alignment and Multi-batch Biological data Analysis} (MAMBA)}, that constructs affinities only across different batches, sets all within-batch affinity blocks to zero, applies batch-size weighting, and normalizes the resulting matrix into a Markov transition matrix. The spectral embedding of this cross-batch transition matrix provides a unified low-dimensional representation for integration and batch-specific embeddings for alignment. We also introduce an adaptive bandwidth-selection procedure that combines pair-specific cross-batch distance quantiles with a global spectral-stability criterion. Theoretically, we formulate a shared latent manifold model for independent multi-batch point clouds, define batch effects {explicitly and rigorously} through batch-specific geometry and sampling distributions, derive the population limiting operator, establish finite-sample control in the clean setting, and prove robustness guarantees under high-dimensional sub-Gaussian noise. Numerical simulations show that the proposed method removes scale and rotation batch effects, recovers cross-batch correspondence, and improves downstream spectral clustering by borrowing structure across batches. Real-data applications to single-cell RNA-sequencing datasets further demonstrate competitive performance on a two-batch PBMC example and strong cell-type recovery on a challenging nine-batch pancreas benchmark.",
+      "authors": "Xiucai Ding, Chao Shen, Hau-Tieng Wu",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "f83c76ab653f6c329eb5a91e72fbd71f1008112c397415f8d1c4ceb774dd0873"
+    },
+    {
+      "id": "2612.12290",
+      "url": "https://arxiv.org/abs/2612.12290",
+      "title": "textGrain: Entropy-Calibrated Watermarking for Language Model Text",
+      "abstract": "Text watermarking enables the detection of model-generated text by embedding a statistical signal during generation. A central challenge is to achieve reliable detection while preserving generation quality and diversity. We introduce textGrain, an unbiased watermarking method that balances detection power and generation diversity through a continuously adjustable budget for entropy reduction. The method is entropy-calibrated by specifying the allowable entropy reduction at each token position as a fraction of the original next-token sampling entropy. We formulate watermarking as entropy-regularized optimal transport where the regularizer is the reduction in sampling entropy, which equals the mutual information between the sampled token and keyed pseudorandomness. This formulation directly connects the watermark signal used for detection to the reduction in sampling randomness. To reduce computational cost, we develop a construction based on vocabulary blocks and integrate it with speculative sampling. Our experiments demonstrate competitive trade-offs between detection power and generation diversity across a range of settings.",
+      "authors": "Xiang Li, Garrett Wen, Xiaohong Chen, Qi Long, Jiayu Bai, Arzav Jain, Florent Joly, Mike Lam, Victor Snyder-Graf, Qingquan Song, Minglei Zhu, Weijie Su",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "8ad1b8497e742fa73128fc7f59e61f576d3fe934364e7f0fc7f3b42860b952c0"
+    },
+    {
+      "id": "2612.12291",
+      "url": "https://arxiv.org/abs/2612.12291",
+      "title": "CoDyClust: Constrained Dynamic Clustering for Microblog Streams",
+      "abstract": "Microblogs are a rich source of information, but the large amount of data they continuously generate is challenging to exploit. Dynamically partitioning similar posts into clusters facilitates knowledge discovery from microblog streams by summarizing their content. We propose a stream clustering approach called CoDyClust, designed to incrementally maintain a topical partition of microposts that prevents posts linked, for example, through a repost or a reply, from being separated. To our knowledge, no existing incremental micropost clustering algorithm offers this capability. CoDyClust adapts to changes in the underlying data distribution over time by letting clusters emerge, evolve, and eventually be archived once detected as inactive. By removing inactive clusters from memory, CoDyClust is able to process the data stream using bounded time and memory. Through extensive experiments on real microblog datasets, we identified configurations of CoDyClust that perform well in terms of both external and internal cluster validity, while remaining computationally efficient. Furthermore, we showed that updating clusters using mini-batches of accumulated new posts, rather than single instances, improves performance according to the F-score. Therefore, CoDyClust is well-suited for live social media monitoring: it reduces the volume of data to analyze by clustering incoming posts on the same topic, while almost never erroneously grouping unrelated posts.",
+      "authors": "Sophie Baillargeon, Thierry Duchesne, Christian Gagn\\'e, Simon Hall\\'e",
+      "categories": [
+        "stat.CO"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "9c854b44ac5523fe874cec26e7ac0b44584d3dac2510079f0086f541bd1edf0e"
+    },
+    {
+      "id": "2612.12296",
+      "url": "https://arxiv.org/abs/2612.12296",
+      "title": "Transfer Learning for Singular Subspace Estimation: Minimax Optimality and Principal-Angle Penalization",
+      "abstract": "Transfer learning can improve statistical estimation when target data are limited or signals are weak by borrowing information from related sources. For singular subspace estimation from noisy low-rank matrices, principal-angle penalization estimates the target subspace using the leading eigenvectors of the target Gram matrix plus a weighted projection onto the estimated source subspace. Variants of this strategy are widely used in transfer and multi-task PCA, spectral clustering, and data integration, yet its statistical properties remain poorly understood. We develop a theoretical foundation for this framework, which we call penalization-based transfer SVD (PT-SVD). We establish non-asymptotic error bounds that characterize the impact of signal strength, source--target discrepancy, dimensionality, and heterogeneous noise, identify the order of the optimal penalty level, and characterize when transfer provably improves upon target-only estimation. We further derive a minimax lower bound for subspace transfer learning and show that, under suitable conditions, the optimally tuned PT-SVD is minimax optimal. A comparative analysis with Average-SVD and Stack-SVD reveals regimes in which these fixed-weight integration methods are inconsistent or rate-suboptimal, whereas PT-SVD remains consistent or rate-optimal. In addition, we propose a data-driven tuning procedure based on bi-cross-validation with theoretical guarantees, and extend the theory to multi-source transfer learning through two source-aggregation strategies. Simulation studies and an application to large electronic health records data corroborate the theory.",
+      "authors": "Zhengchi Ma, Chenyin Gao, Rong Ma, Rui Duan",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "9b0c5e58e7dbf3823e09479f6169508274b6ae58ffc998bbccddc81c072563e9"
+    },
+    {
+      "id": "2612.12364",
+      "url": "https://arxiv.org/abs/2612.12364",
+      "title": "Doubly robust mediation analysis of recurrent events with time-varying mediators and a terminal event",
+      "abstract": "In many studies, time-varying mediators and confounders are measured at scheduled visits, while recurrent events and death are observed in continuous time. We focus on mediation analysis in this scenario, and our framework allows earlier events to influence later mediators, confounders, and event rates. Using stochastic mediator interventions at each visit, we define direct and indirect effects on the mean cumulative event count before death or the end of follow-up. We establish identification through recursive outcome regression and inverse probability weighting. Since estimators based on either approach alone are sensitive to model misspecification, we obtain a doubly robust estimator by explicitly deriving the efficient influence function and using it to construct a cross-fitted one-step estimator. An exact bias decomposition establishes double robustness when either the weights or a coherent set of outcome regressions and event-rate models is estimated consistently. The effectiveness of our approach has been demonstrated through numerical simulations, where, with recurrent-event feedback and shared frailty, it exhibits low bias when either the outcome models or the transport weights are misspecified.",
+      "authors": "Yu Gui, Zhimei Ren, Dylan Small, Ashkan Ertefaie",
+      "categories": [
+        "stat.AP",
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "ec6eda054298f8d675c24aa8bc9530207d6b0017e7f60e4d916fca9fdce89409"
+    },
+    {
+      "id": "2612.12402",
+      "url": "https://arxiv.org/abs/2612.12402",
+      "title": "Bayesian Time-to-event Density Regression with Application to High Dimensional Data",
+      "abstract": "Selecting genes associated with survival from high-throughput expression data usually relies on a parametric model for the event times, and can fail when that model is wrong. We propose a Bayesian linear transformation model for right-censored survival times in which an unknown monotone transformation of the log time follows a Gaussian linear regression. The transformation has a Gaussian process prior constrained to be nondecreasing; an affine transformation gives the log-normal accelerated failure time model. The predictors shift the location of the response on the transformed scale, not its scale or shape. A horseshoe prior on the coefficients allows more predictors than subjects, and censored times are imputed by data augmentation. In simulations with non-normal log event times, the model selected exactly the data-generating predictors in at least 94 of 100 replicates in every setting, against 19 to 83 for a log-normal model with the same prior at the smaller sample size, and predicted held-out observations better throughout. In glioblastoma data from The Cancer Genome Atlas, with 48 and 17,814 genes, it had a smaller DIC and WAIC than the log-normal model, but no coefficient had a 95% credible interval excluding zero, and the two predicted held-out survival about equally well.",
+      "authors": "Arnab Kumar Maity, Debdeep Pati, Indrajit Ghosh, Bani K. Mallick",
+      "categories": [
+        "stat.AP",
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "7a291d79691e0671af4919fe5728840c6c7bc6f7a53084731f9b553b45272f1f"
+    },
+    {
+      "id": "2612.12473",
+      "url": "https://arxiv.org/abs/2612.12473",
+      "title": "FactorRoute: Cost-Aware Conformal Routing of Large Language Models",
+      "abstract": "Calling multiple large language models (LLMs) can improve coverage but increases inference cost. Existing risk-controlled routers do not fully capture query-specific joint failures, and coverage thresholding need not minimize expected cost. We propose FactorRoute, which combines marginal failure probabilities from an existing router with a one-factor copula representing residual query difficulty. With one dependence parameter per model, it estimates joint failure probabilities for arbitrary model subsets through one-dimensional integration. These estimates guide model ordering and a Lagrangian (LG) depth rule that trades cost against risk. Conformal calibration preserves the marginal risk guarantee regardless of estimation accuracy under exchangeability. We establish the oracle optimality of LG along prescribed model sequences and derive a finite-sample cost bound for the calibrated rule. Under augmented loss, FactorRoute reduces cost relative to RACER-G in every evaluated task/pool--target pair, often by about half. On RouterBench, its mean dollar cost is lower than that of independence in 14 of 15 task--target pairs and tied in the other at the reported precision, and lower than that of other dependence-aware routers' default policies in most.",
+      "authors": "Yijia Li, Maochao Xu, Peng Zhao",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "ae2db875f84c2bdf9c455999c16038885aac2ccc29d91816993297d3a0b8943d"
+    },
+    {
+      "id": "2612.12504",
+      "url": "https://arxiv.org/abs/2612.12504",
+      "title": "Robust Rao's score tests on correlation matrices under elliptical distributions",
+      "abstract": "Rao's $\\beta$-score tests on correlation matrices, built from restricted minimum density power divergence estimators with tuning parameter $\\beta\\geq0$, were derived under the multivariate normal model. Over the elliptical family their asymptotic theory is governed by two scalars, which coincide in the likelihood case $\\beta=0$ and differ in general for $\\beta>0$. The constant of Tyler (1983) determines the efficiency of the tests, whereas the factor by which the distribution of the test-statistic under the null hypothesis departs from the chi-square distribution is the relative variance of the off-diagonal part of the estimating function. Correcting by Tyler's constant, the natural extension of the likelihood theory, does not restore the nominal size. We give explicit expressions of both scalars and estimate the correct factor by cross moments of the standardized observations. Under regularity conditions, which involve no moments for $\\beta>0$, the corrected tests keep the nominal asymptotic size at every elliptical distribution and, when testing uncorrelatedness, also for independent, identically distributed and symmetric components, which need not be elliptical.",
+      "authors": "Nirian Martin, J. Miguel Marin",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "05c7371534df8f4179264c205829e5d6b9641381e489ea888dc8ae1e046753dc"
+    },
+    {
+      "id": "2612.12508",
+      "url": "https://arxiv.org/abs/2612.12508",
+      "title": "From Capacity Frontiers to Operating Rates in Complex Networks",
+      "abstract": "From metabolism to messaging, traffic to trade, complex networks typically operate well below their empirical limits. Estimating operating rates traditionally requires domain-specific knowledge. We demonstrate that a wide range of complex networks share a generally consistent separation between capacity and typical activity. We formalize this regularity by proposing Structural Capacity Theory Frontier Anchored Rates (SCT-FAR), an operating rate estimator built on Structural Capacity Theory (SCT). The capacity frontier, an empirical upper bound on the maximum rate, is lowered log-additively by Extreme Value Theory (EVT) calibration and learned utilization. Across operating rates that span nearly 6 orders of magnitude (~730,000x), overdispersed estimators trained on one set of domains estimate every expected operating rate in entirely different domains within a factor of 3. Frontier anchoring removes most of the variation that an estimator must explain before it is trained. Prediction quality is equivalent across resampling regimes, yet degrades when the frontier is removed, replaced, or reassigned across systems. These findings support the capacity frontier as a generalizable reference point that describes how network capacity informs typical activity across otherwise unrelated systems.",
+      "authors": "Nicholas Kunz, H. Oliver Gao",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "23ab01dbe180e006eae3b1a09af5525aa8f5febf4018c1860a015b356d245ea4"
+    },
+    {
+      "id": "2612.12519",
+      "url": "https://arxiv.org/abs/2612.12519",
+      "title": "GeoUniCP: Geographic Conformal Prediction Whose Validity Follows the Observation Design",
+      "abstract": "Geographic models map outcomes and explanations at unobserved places, where decisions need ranges that can be trusted. Whether a range deserves trust depends less on the model than on how places entered the data: by random or unequal-probability sampling, as whole clusters, at convenient sites, or through audits of a new region. Published geographic conformal methods supply locality but are built for random, dense observations; GeoUniCP keeps them as special cases, taking locality from neighbors and validity from the observation design. Under unit-level probability designs, intervals and joint boxes for explanation vectors reach nominal coverage on average over unobserved units in finite samples, whatever the spatial dependence; whole-cluster samples bound expected misses relative to expected targets; screening controls the false discovery rate under fixed-weight designs. Nonrandom sites receive diagnostics; a simple random audit restores a guarantee whose exact law sizes the audit. On benchmark maps, coverage followed the design wherever a guarantee applied; ignoring it lowered coverage most in the least-sampled places. Survey weights improved estimated coverage of small lakes, most of a national lake population; random audits calibrated a PM2.5 model transferred to China's sparse west; and joint boxes covered whole house-price explanation vectors at the target rate.",
+      "authors": "Peng Luo",
+      "categories": [
+        "stat.AP",
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "806e1657b321a82f282385a0b61b10be54470f1e96e9341d8a4ea20515042c93"
+    },
+    {
+      "id": "2612.12544",
+      "url": "https://arxiv.org/abs/2612.12544",
+      "title": "Causal Decomposition of Group Differences: Identification Regimes, Optimal Coupling, and Doubly Robust Estimation",
+      "abstract": "The difference in mean response between two groups can be decomposed into a structure effect, due to differences in covariate-response relationships, and a composition effect, due to differences in covariate distributions. Yet it is rarely made explicit when such decompositions have causal meaning. We address this question for the model-agnostic decomposition (MAD), a game-theoretic attribution of the difference to a model switch and covariate switches, with the two groups paired by a minimum-switching-distortion (MSD) coupling. Reading the switches as interventions, we establish three identification regimes---the group as an exposure, the covariates as intervention targets, and the group as an exposure with the covariates as mediators---under which the same effects acquire distinct causal meanings. The MSD coupling induces the least-change covariate intervention and minimizes an extrapolation bound. We then develop cross-fitted doubly robust estimators that retain the exact additivity of the decomposition, are asymptotically normal for both the aggregate and covariate-specific effects, and are efficient for the aggregate effects. Our simulations support the double robustness, efficiency, and near-nominal coverage of the estimators and the benefit of the MSD coupling. Applications to antibiotic exposure and type 1 diabetes, 401(k) eligibility and savings, and race and mortgage denial illustrate the three regimes.",
+      "authors": "Hyunwook Koh",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "0c43a18858e402e91af0a16f159d659f120962635caa6b3dd8652bac534d0572"
+    },
+    {
+      "id": "2612.12588",
+      "url": "https://arxiv.org/abs/2612.12588",
+      "title": "Adaptive K-Nearest-Neighbor Multiple Imputation with Bayesian Relevance Learning",
+      "abstract": "Missing covariates are common in biomedical research, where high-dimensional auxiliary information may be available to support imputation for downstream regression analyses. We propose adaptive k-nearest-neighbor multiple imputation (akNNMI), a two-stage framework that combines Bayesian relevance learning with nonparametric imputation. A spike-and-slab model evaluates the relevance of candidate predictors, including high-dimensional auxiliary variables, for predicting the incomplete covariate. Posterior relevance weights are used to construct adaptive nearest-neighbor distances, with neighborhood size selected by cross-validation. Pointwise consistency of the associated estimator is established under regularity conditions. Extensive simulations evaluate akNNMI across varying missingness mechanisms, auxiliary dimensions, and missing proportions, with comparisons against traditional and modern imputation methods. The proposed method demonstrates strong variable-selection, estimation, and inferential performance across the examined settings. We also apply akNNMI to the Vanderbilt Memory and Aging Project to investigate the association between the cerebrospinal fluid A\\b{eta}42/A\\b{eta}40 ratio and memory performance, using high-dimensional plasma proteomic measurements as auxiliary information. Method implementation and reproducible code are available in the aknnMI R package.",
+      "authors": "Haoyang Yi, Timothy J. Hohman, Angela L. Jefferson, Qingxia Chen, Panpan Zhang",
+      "categories": [
+        "stat.AP",
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "6573276d00880840b146d9f4de9fe9b6ce6272f860dc1ab97bfc119c7f76923d"
+    },
+    {
+      "id": "2612.12599",
+      "url": "https://arxiv.org/abs/2612.12599",
+      "title": "Temporal disaggregation of climate variables using affine processes under time-average constraints",
+      "abstract": "We propose an algorithm to simulate a $d$-dimensional affine process on a discrete time grid of $l$ points, conditionally on the past and on the average of the process over the grid, a setting that arises in the temporal downscaling of climate model output. The dimension of the problem reduces from $d \\times l$ to $d$ by simulating the process iteratively from one time step to the next, updating the average constraint at each step. The conditional density of the random variable to be simulated at each time step is proportional to the transition density of the affine process; the Fourier transform of the ratio between these two densities satisfies a simple recursion in the affine case. This yields an exact rejection sampling algorithm (up to the numerical inversion of the Fourier transform) and an importance sampling algorithm. We apply the method to the hourly downscaling of temperature and wind speed in Clermont-Ferrand, France. Compared with a $K$-nearest-neighbours (analogue) algorithm, the affine models improve the hourly distributions of the wind speed and of the resulting wind power production, a non-linear function of both variables. The method mitigates two limitations of the analogue approach: unrealistic transitions between consecutive days, and, under non-stationarity as in climate projections, the repeated use of the same daily cycles.",
+      "authors": "Marouane Battach, Thomas Deschatre, Pierre Gruet, Sven Karbach",
+      "categories": [
+        "stat.AP"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "83813feb313fad1ba7fe701165eb053d6c7d7911635c2173b709483f01bc7970"
+    },
+    {
+      "id": "2612.12612",
+      "url": "https://arxiv.org/abs/2612.12612",
+      "title": "TotalChest: An Automatic 71-Structure Segmentation Model for Chest CT with Application to Anatomical Network Analysis",
+      "abstract": "Background and Objective: Robust automated chest CT segmentation can support multistructure measurement in large cohorts. We developed TotalChest for 71-structure segmentation and evaluated applications to anatomical association networks and intercostal muscle quantification. Methods: TotalChest was developed using a three-stage nnU-Net training strategy combining 192 expert-refined scans, pseudo-label pre-training on 4,546 scans, and fine-tuning. In a 3,967-scan cohort, group-level anatomical networks were constructed from age- and sex-adjusted CT attenuation measurements. Network density, clustering coefficient, modularity, node degree, and pairwise correlations were compared between disease groups and healthy controls. Intercostal muscle volume was normalized to body surface area and compared across groups. TotalChest is publicly available at https://doi.org/10.5281/zenodo.24105872. Results: TotalChest achieved mean Dice $0.901\\pm0.092$ across evaluable structures in the 71-label set on the combined internal test. For 60 shared structures in 30 pathological scans, Dice was 0.898 versus 0.828 for TotalSegmentator and 0.845 for CADS. Public-dataset Dice was 0.916 for TotalChest and 0.939 for TotalSegmentator; COVID-19 lung Dice was 0.981, 0.944, and 0.960 for TotalChest, TotalSegmentator, and CADS. Disease-group networks had higher numerical density and modularity under the primary threshold, but density ordering reversed under significance-only selection. ICVI was lower in all disease groups (P < 0.001). Conclusions: TotalChest demonstrated robust multi-structure segmentation across normal and pathological chest CT scans, supporting automated, large-scale quantitative analysis of thoracic anatomy.",
+      "authors": "Hanzhe Li, Lin Fu, Xinyi Chen, Xin-Gui Peng, Ziwei Nie",
+      "categories": [
+        "stat.AP"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "5fdfd6b19ca00a195be97d3107508331e23156cd004ae71390c8e43a9bff6fe1"
+    },
+    {
+      "id": "2612.12707",
+      "url": "https://arxiv.org/abs/2612.12707",
+      "title": "Simulation-Based Expectation-Maximization with Diffusion Models for Inferring Structured Backgrounds in Astronomical Images",
+      "abstract": "Background estimation is a fundamental stage in astronomical image processing pipelines and is important for studying the interstellar medium (ISM). Current background-estimation approaches make strong assumptions about the background's structure, limiting their ability to recover the background faithfully in the Galactic plane, where the ISM varies on small spatial scales and stars are dense. We propose inferring the background with minimal assumptions about its structure, instead assuming the foreground component is fully specified. To operationalize this assumption, we introduce a simulation-based expectation-maximization (EM) scheme that infers backgrounds using a fixed foreground simulator and a conditional diffusion model of the background, updated at each EM iteration. In experiments with semi-synthetic data, the proposed method exhibits lower flux bias than three comparators and preserves the background's autocorrelation structure. In optical images from the Dark Energy Camera Plane Survey (DECaPS) of the inner Galactic plane, with stellar crowding and diffuse structure that varies on small scales, we produce maps of the ISM that agree with far-infrared dust maps and extend to finer scales than far-infrared telescopes resolve.",
+      "authors": "Gabriel Alfonso Patron Herrera, Jeffrey Regier",
+      "categories": [
+        "stat.AP"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "96fc17aa027f723c5c3bc973bb58d51e8b08218b9cb3445a65ca02cef61f4f26"
+    },
+    {
+      "id": "2612.12765",
+      "url": "https://arxiv.org/abs/2612.12765",
+      "title": "FreeWaySim: A Macroscopic Simulation Tool for Both First- and Second-Order Traffic Flow Modeling",
+      "abstract": "Macroscopic traffic flow models are the usual basis for evaluating freeway management strategies and the first order Cell Transmission Model (CTM) and the second order METANET are the two most widely used. The existing software, however, will only run one model at a time so to compare them you need to have separate descriptions of the same freeway. This paper presents FreeWaySim, a Python tool with a GUI which allows one freeway description to be run with either model. Ramp controllers, incidents, performance measures, diagnostics, field data comparison and automatic METANET calibration are all shared. The CTM reproduces the CTMSIM to machine precision. METANET uses the standard formulation with the merging, lane drop and speed limit terms and matches an independent implementation to about 10^-15. All 30 of the benchmark checks against traffic flow theory pass. On a hypothetical 10 mile corridor with a lane drop and nine ramps, identical inputs led to materially different results. METANET predicted 21% less delay, a 26% reduction in evening peak travel time, shorter queues and a 6% capacity drop which the CTM is unable to reproduce. The models agreed on the direction of the ramp metering and incident effects but the magnitudes differed by a factor of three to four. A single parameter change could move METANET's delay from -41% to +143%, a range wider than the gap between the two models. Calibration therefore matters far more than model choice and having a shared tool makes the model dependence visible before it ever gets to the point of making a decision.",
+      "authors": "Nazmul Haque",
+      "categories": [
+        "stat.CO"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "81171cc28a1c8e231433122b2b690f37ada4372a84e4892d61bce911d27677bd"
+    },
+    {
+      "id": "2612.12826",
+      "url": "https://arxiv.org/abs/2612.12826",
+      "title": "Test martingales for right-censored data",
+      "abstract": "We develop a class of two-sample tests for the equality of hazards with right-censored data that can be used to target both proportional and nonproportional hazard alternatives. The tests are based on test martingales and are valid at every sample size. We completely characterize all test martingales for this problem. Specifically, all test martingales arise from a predictable weight process, which can be chosen to target alternatives of interest. The power of the tests tends to one under mild regularity assumptions. We derive the optimal weight against any specific alternative and work out two examples: delayed treatment effects and crossing hazards. We study the power of the proposed tests through simulations and apply the tests to the VITAL trial which aims to detect a late treatment effect of vitamin D on cancer death.",
+      "authors": "Dante de Roos, Tijn Jacobs",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "b4fe3ca8f4390811cebc465baf433a937879220b66fcc0cb3386425d2865e823"
+    },
+    {
+      "id": "2612.12886",
+      "url": "https://arxiv.org/abs/2612.12886",
+      "title": "Flexible Bayesian hazard rate modelling with functional form checking using diffusion processes",
+      "abstract": "In many time-to-event data applications, the functional form of the hazard function is of interest. For parametric survival models, biased estimates could occur if the hazard function itself is misspecified. In this paper, a flexible Bayesian survival model is proposed using a diffusion prior. More specifically, a piecewise constant hazard, one of the traditional parametric assumptions of the hazard, is considered in combination with a discretised diffusion prior. Given a prior belief of the family of hazard functions and the underlying distribution of the time-to-event, the log-hazard between two consecutive time knots is assumed to be the sum of the log-hazard prior belief evaluated at a time between the knots and the discretised diffusion. Thus, the diffusion is employed as a noise process to adjust the corresponding hazard function from the prior belief if this is informed by the data, leading to a flexible Bayesian survival model with a summary parameter that can be used as an indicator of deviation from prior hazard belief.",
+      "authors": "Jimmy Huy Tran, Axel Gandy, Tore Selland Kleppe, Jan Terje Kval{\\o}y",
+      "categories": [
+        "stat.AP",
+        "stat.CO",
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "850ace13537ff17664bd33c45b56e92d3836a9add143dc9e47aae73fe48b33dd"
+    },
+    {
+      "id": "2612.12888",
+      "url": "https://arxiv.org/abs/2612.12888",
+      "title": "Estimating Product-Specific Information in Online Reviews: Inference and Application to Digital Games",
+      "abstract": "Online reviews play a significant role in the marketplace for goods and services, but audience reactions do not always reflect how much information a review contains about a product. We shift the focus from audience reactions to how much a review reveals the identity of the product it describes. We analyze $1.5$ million English-language digital game reviews posted on Steam between $2015$ and $2024$. The reviews cover ten focal games and five genre groups comprising 90 additional games. We measure product specificity using an entropy-loss-based predictive information criterion. Using cross-fitting, we estimate aggregate predictive information and group averages, and use regression analysis to examine how review characteristics relate to specificity scores. A multinomial logistic classifier shows that review text increases product specificity by an average of $0.833$ bits per review, a $21.3$\\% reduction in entropy loss. Product-specific information increases substantially with review length. For the focal games, average review length declined over time, lowering unadjusted specificity across years; however, after controlling for review length, specificity increased over time. We also find that reviews with more helpful or funny votes tend to have higher specificity scores. Finally, within a two-stage inference framework, we derive standard errors for these estimates. We show that uncertainty from fitting the multinomial logistic classifier has a negligible effect on the large-sample standard error of the overall mean score but can contribute to the standard errors of subgroup means and regression coefficients.",
+      "authors": "Jiaqi Fan, Paromita Dubey, Gourab Mukherjee, Qiujie Qiu",
+      "categories": [
+        "stat.AP"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "3350a6c887e2d44fae86c3fb40a7f29bfb72c38b27218c0d7ec7c9cbf4a91d84"
+    },
+    {
+      "id": "2612.12996",
+      "url": "https://arxiv.org/abs/2612.12996",
+      "title": "Reference-based multiple imputation for recurrent events with a dependent terminal event",
+      "abstract": "Recurrent event burden depends on event frequency and survival. When observation of recurrence and vital status ends before the analysis horizon while a participant is alive, sensitivity analysis must address both processes. We develop reference-based multiple imputation using piecewise constant recurrence intensities and mortality hazards linked through shared Gaussian log frailty. Separate borrowing weights retain, attenuate, or remove conditional treatment effects after censoring. Imputation preserves observed histories and uses joint posterior draws of parameters and participant frailties. Each imputation completes survival first, then generates recurrent counts before death or the analysis horizon. Completed datasets provide contrasts in cumulative counts, death risk, and restricted mean survival, with inference using Rubin's rules. Separate simulations assess parameter recovery and inference after imputation. Under matched generating and imputation assumptions, treatment contrasts had small bias. Continuation of assigned treatment effects gave coverage broadly close to nominal; removing both effects after censoring produced conservative coverage. An application to hospitalization and mortality in a public heart failure trial subset illustrates how mortality borrowing can offset increases in recurrent counts by shortening survival. The framework makes assumptions about both unobserved processes explicit and supports interpretation of recurrent event burden alongside survival.",
+      "authors": "Divan Aristo Burger",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "18bd64e7de2e9b8ea57111ebbca296556cfd7b41375173600905d78b2709038f"
+    },
+    {
+      "id": "2612.13116",
+      "url": "https://arxiv.org/abs/2612.13116",
+      "title": "A two-decade analysis of butterfly occupancy trends in southwestern France reveals more declines than increases",
+      "abstract": "Tracking species trends at national or regional level allows to pilot local conservation policy. However, precise information at regional scale is often lacking when the desired spatial grid is fine-scaled and standardized surveys are sparse: one solution involves pooling diverse available datasets using appropriate models. Using multi-season site-occupancy models, we estimated annual occupancy of 104 species of butterflies over 20 years (2005-2024) by combining opportunistic and standardized data from southwestern France. Because data quantity increased over time, we ran simulations to evaluate which model out of several state-of-the-art options robustly separated true occupancy from data-quantity trends. We then compared estimated occupancy, na\\\"ive occupancy, and abundance trends, and evaluated estimated area of occupancy against red list thresholds. In simulations, occupancy models with temporal autocorrelation and year random effects yielded unbiased occupancy estimates and fair uncertainty estimates when data were scarce, in spite of increases in data quantity over time. In empirical analyses, 65 out of the 104 evaluated species (62.5%) showed an occupancy decrease, in line with trends in other countries. The occupancy-abundance correlation was positive for 72% of the species, and strongly so ($\\geq 0.25$) for 17 species. Estimated occupancy area was always larger than red list thresholds, indicating that current distributions may be wider than previously documented. Eight out of 28 Data Deficient and Near-Threatened species showed higher decline probability than threatened species, and occupancy decline exceeding 30%, and may therefore become locally threatened in the coming decades.",
+      "authors": "Andr\\'e Lu\\'is Luza, Didier Alard, Fr\\'ed\\'eric Archaux, Fr\\'ed\\'eric Barraquand",
+      "categories": [
+        "stat.AP"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "5e8562c705f7c05f1d645537c7379a98a1012a0e134f98531a9c24e00723068a"
+    },
+    {
+      "id": "2612.13212",
+      "url": "https://arxiv.org/abs/2612.13212",
+      "title": "Separating two baselines in generated distributions by varying the generator mass",
+      "abstract": "A distribution obtained from the mass of an expanding interval can depend on two unknown baseline distributions, one at each endpoint. Even when each endpoint identifies its own baseline, their contributions can cancel. We describe all decompositions of a single observed law and show how changing the generator mass on either side of the common endpoint separates the baselines. The resulting experiment is a mixture with known, varying concentrations. For independent observations with arbitrary deterministic weights, let D be the sum of their squared deviations from their mean. Over continuous endpoint distributions, uniform recovery in expected supremum norm is possible exactly when D diverges. At a fixed interior threshold the minimax mean squared error for the difference of the endpoint distributions is asymptotic to 1/(4D). A least favourable submodel attains this bound even with complete observations. We contrast the design-based result with tail identification under Weibull restrictions and give a distribution-free diagnostic for the assumption that the endpoint laws are shared across designs.",
+      "authors": "Felipe Ricardo Santos de Gusm\\~ao, \\^Anttony Teixeira de Oliveira, P\\^amella Bezerra Cavalcanti Teixeira",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "6d2921ace8f6fc60239def0a09e569d7fc65ad2df260ca9e7417b164c117c3f1"
+    },
+    {
+      "id": "2612.13223",
+      "url": "https://arxiv.org/abs/2612.13223",
+      "title": "Detecting distinct tail shapes from grouped maxima",
+      "abstract": "The maximum of independent inverse Weibull variables has a distribution function whose negative logarithm is a positive combination of inverse powers, so the law determines the distinct shape parameters and the total coefficient attached to each. We study how much of this information survives when each maximum is recorded only through the bin it falls in, for a fixed set of cutpoints. On a geometric grid the negative logarithms of the cumulative probabilities at the cutpoints are power moments of a finite positive measure, which places the problem within the classical Prony and Hankel moment framework. We show that $2r$ cutpoints identify every law with at most $r$ distinct shapes; that, among such laws, $2r-1$ cutpoints determine whether there are exactly $r$; and that, for $r\\ge2$, $2r-2$ cutpoints do not. For a cluster of $m$ shapes merging at scale $h$, we establish a sharp detection boundary against laws with at most $m-1$ shapes: detection is impossible when $nh^{4m-4}\\to0$, and a test whose size is at most $\\alpha$ for every sample size has power tending to one when $nh^{4m-4}\\to\\infty$. The lower bound rests on a positive Gauss quadrature with one fewer node and holds for every fixed finite set of cutpoints, so no other fixed grid improves the rate exponent. For two shapes, three cutpoints support a simpler studentized test with an asymptotic critical value, whose local power on the $n^{-1/4}$ scale is derived in closed form and agrees closely with simulation.",
+      "authors": "Felipe Ricardo Santos de Gusm\\~ao, P\\^amella Bezerra Cavalcanti Teixeira, \\^Anttony Teixeira de Oliveira",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "18ac375865c7f6545d1a3b3fee0948ddcf4c9d7f3fad4fb75b7558cb87bba5f2"
+    },
+    {
+      "id": "2612.13232",
+      "url": "https://arxiv.org/abs/2612.13232",
+      "title": "Estimating the causal effect of a cumulative exposure on an outcome in studies prone to confounding and irregular visits",
+      "abstract": "Methods have recently been proposed to address the challenges of confounding and irregular visits when aiming to study causal effects from longitudinal studies, but they mostly focused on acute exposure effects. This work instead proposes a methodology to estimate the causal effect of a cumulative exposure on a continuous outcome in non-experimental longitudinal studies. Inverse Density of Treatment (IDT) and Inverse Intensity of Visits (IIV) weights are incorporated into estimating equations to yield the proposed Inverse Density Exposure and Monitoring estimator (IDEM). Using the properties of two-step estimators, we derive the asymptotic distribution of IDEM that is valid under a set of standard regularity conditions. A simulation study is conducted to evaluate the performance of the IDEM, compared to the ordinary least squares, IDT-weighted least squares and IIV-weighted least squares estimators. The four estimators are further compared in a causal analysis of the Phenobarb dataset available in the MEMSS package of the CRAN repository in R. In these data, we evaluate the causal effect of one unit increase in phenobarbital dosage on its concentration in the blood in newborns.",
+      "authors": "Mathilde Dicaire-Cartier, Janie Coulombe",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "9a460f39fd95aaeace8c47b56b4f23250508afee2da964a1dfead00ed0cb0b6b"
+    },
+    {
+      "id": "2612.13241",
+      "url": "https://arxiv.org/abs/2612.13241",
+      "title": "Calibrated p-values for Bayesian Hybrid Randomized Control Trials with Historical Control Borrowing: Implications for handling multiple endpoints and error control",
+      "abstract": "Bayesian methods that borrow external information are increasingly used to improve clinical trial efficiency, particularly via hybrid randomized designs that incorporate historical data for the control arm while preserving randomization. A practical challenge is integrating a Bayesian primary analysis with frequentist testing of secondary endpoints under multiplicity control. We propose a p-value-based framework for Bayesian analyses with informative priors on the placebo component and weakly or non-informative priors for treatment. We study two calibrated constructions: (i) a Box-style prior-predictive p-value that compares the observed treatment statistic to its predictive distribution under the null implied by the placebo model, and (ii) the Marshall-Spiegelhalter conflict p-value defined as the posterior probability that the treatment effect does not exceed the placebo effect. The conflict p-value aligns naturally with Bayesian success criteria expressed as posterior probabilities of benefit. Both p-values condition on the external information, being calibrated under a null defined by the Bayesian model, including the informative control prior, rather than a purely frequentist null. Using directed acyclic graphs, we show how both approaches generalize to arbitrary Bayesian models, including hierarchical and longitudinal structures. Simulations in a longitudinal repeated-measures setting with staggered follow-up and historical placebo borrowing evaluate null calibration, dependence on nuisance-parameter sharing, and operating characteristics relevant to confirmatory use. As these p-values are approximately uniform under this null, they can be combined with frequentist p-values in standard gatekeeping procedures across multiple endpoints. The resulting testing strategy remains consistent with the Bayesian analysis, as the external control information enters through the agreed prior.",
+      "authors": "David I. Ohlssen (Novartis Pharmaceuticals Corporation, East Hanover, NJ, USA), Andrew Bean (Novartis Pharmaceuticals Corporation, East Hanover, NJ, USA), Bj\\\"orn Bornkamp (Novartis Pharma AG, Basel, Switzerland)",
+      "categories": [
+        "stat.AP",
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "aeb4e5586668758752c86091d72ce8643d65612d20d3491444f9d712beab3e3d"
+    },
+    {
+      "id": "2612.13331",
+      "url": "https://arxiv.org/abs/2612.13331",
+      "title": "Finite-particle bias correction for entropy-regularised mean-field optimisation",
+      "abstract": "Entropy-regularised mean-field optimisation problems arise across computational statistics and machine learning, including in predictively oriented uncertainty quantification and the training of mean-field neural networks. Unfortunately, solving such problems is challenging: the minimiser is generally only characterised implicitly via a fixed-point equation, rather than through an unnormalised density that can be evaluated pointwise. To overcome this challenge, one approach is to construct a suitable finite-particle approximation to the minimiser. Whilst computationally convenient, this approach introduces a systematic bias for any finite number of particles. In this paper, we explicitly characterise the leading term in this bias, and use the resulting expansion to construct two implementable bias corrections. Both provably eliminate the leading-order bias, thus yielding more accurate approximations to the mean-field minimiser.",
+      "authors": "Louis Sharrock, Yann McLatchie, David T. Frazier, Jeremias Knoblauch",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "e8f7f916d96b4700074d6c40278554e51b71aca55ee21a11ecde738fba99b91d"
+    },
+    {
+      "id": "2612.13346",
+      "url": "https://arxiv.org/abs/2612.13346",
+      "title": "Sensitivity of Expression-Derived Domains to Analysis Choices in Three Visium Sections",
+      "abstract": "Spatial transcriptomics analyses involve many reasonable choices, from normalization to clustering resolution, and a study usually reports one. We ran a curated set of 30 pipelines on three public Visium sections (two mouse-brain, one breast-cancer) and all 864 combinations of our listed options on two of them, and measured how much the results agree. On the mouse-brain H&E section, the number of expression-derived domains ranged from 8 to 23 across curated pipelines (mean pairwise ARI 0.68); in the factorial, mean pairwise ARI was 0.63 in brain and 0.51 in tumor. In a main-effects ANOVA on the factorial, clustering resolution had the largest share of variance in domain count (81% in brain, 63% in tumor), followed by the neighbor-graph size. These are descriptive results for three sections; our per-spot agreement score depends on a reference pipeline, our tests ignore spatial dependence, and we report the consensus estimator and single-pipeline predictor as exploratory. Code and configuration are public.",
+      "authors": "Sparsh Roy, Kevin Zhou, Adharv Pemmasani, Arhaan Shah, Samuel Girmachew, William Langille, Aarush Verma, Ishant Ghimiray, Fayzan Khan",
+      "categories": [
+        "stat.AP"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "2dd3f494f1c0aabf20c9198ac4d87f0ab1e9361c5d8934cf10e1a4ca878f750a"
+    },
+    {
+      "id": "2612.13491",
+      "url": "https://arxiv.org/abs/2612.13491",
+      "title": "Jackknife+: new insights, extensions and merging",
+      "abstract": "Jackknife+, introduced by Barber et al. (2021), is a method based on leave-one-out estimates that provides distribution-free prediction intervals with finite-sample coverage guarantees. In this work, we establish a connection between Jackknife+ and the notion of p$^*$-values (Wang, 2024). This is not only of theoretical interest, but also leads to new extensions of the method. Randomization allows us to strengthen coverage guarantees or obtain smaller prediction sets without compromising validity. Interestingly, prediction sets obtained from different Jackknife+ procedures (e.g., Jackknife+ prediction sets obtained via different learning algorithms) can be combined without any loss in the coverage guarantee, a property not generally enjoyed by distribution-free methods beyond trivial aggregation schemes.",
+      "authors": "Matteo Gasparin",
+      "categories": [
+        "stat.ME"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "209590025f1ce90ac27e05a2bb1e7b103df1e0b341abc26735ecfb64d0e0033a"
+    },
+    {
+      "id": "2612.13515",
+      "url": "https://arxiv.org/abs/2612.13515",
+      "title": "Fast Detection of Abrupt Changes in Epidemiological Models",
+      "abstract": "Epidemic dynamics can shift abruptly when a new variant emerges, an intervention is imposed, or the reporting system changes, and our focus is on estimating these time points. Existing changepoint methods for compartmental models are predominantly Bayesian and either fix the number of changes in advance, allow only a single change, or assume complete reporting. The few frequentist approaches use deterministic dynamics and, to the best of our knowledge, lack theoretical guarantees. We propose EpiC, a general frequentist method for estimating an unknown number of abrupt parameter changes in stochastic epidemic models using a goodness-of-fit criterion. We then study the method in detail for stochastic compartmental models, using a Poisson approximate likelihood that is inexpensive to evaluate and can be maximised by gradient-based optimisation. Under regularity and identifiability conditions, we establish consistency of the underlying single-changepoint test as the population size $N$ grows and show that it consistently detects vanishing parameter changes of size $\\Delta \\gg N^{-1/2}$. We also prove that this rate is optimal: no test can consistently detect changes of size $\\Delta = \\mathcal{O}(N^{-1/2})$. Numerical experiments demonstrate good performance in both single- and multiple-changepoint scenarios. We analyse the 1995 Ebola outbreak in the Democratic Republic of the Congo and the first COVID-19 wave in Lombardia, identifying changes consistent with documented interventions and changes in reporting. Code is available at https://github.com/gtromano/EpiC/.",
+      "authors": "Florian Pein, Lorenzo Rimella, Gaetano Romano",
+      "categories": [
+        "stat.AP",
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "32ff99c2006def916b48d5c1f94be30a082ef334ee6d3b6843fcc9f878c89b98"
+    },
+    {
+      "id": "2612.13586",
+      "url": "https://arxiv.org/abs/2612.13586",
+      "title": "Interpreting adversarial evidence in risk-based assurance of complex models",
+      "abstract": "Complex models, including deep neural networks, reinforcement learning policies, learned surrogates, large language models and other foundation models are increasingly deployed where their outputs have significant consequences: interpreting medical images, controlling vehicles, screening inspection data, or acting as agents that write and execute code. AI policy states what assurance of such models should achieve, but generally not how to demonstrate it. Adversarial methods, which deliberately search for conditions that cause failure, can provide part of this missing technical detail. This paper makes two contributions. Firstly, it provides a review of methods within a single formulation, grouped into four families by the information they provide: finding, characterising, estimating and bounding failures. Secondly, it relates this information to the requirements of an assurance case: that risk (combining reliability and resilience analyses) is tolerable. Robustness, widely reported in scientific literature, is an insufficient measure for risk-based assurance, and evidence from an adversarial method is limited by its capability, analogously to how the value of inspection of a physical asset is limited by the performance of its sensing technology. Explainability complements adversarial testing, by revealing structure that testing can then quantify. In a worked example of two competing models, it was demonstrated that a rank-ordering of competing models by robustness will not necessarily match their reliability ordering.",
+      "authors": "Domenic Di Francesco, Adam Sobey, Christopher Nathan",
+      "categories": [
+        "stat.AP"
+      ],
+      "announce_type": "new",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [
+          "reinforcement learning"
+        ],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "322f0a9352c438447475c06b5c7b24c32035fe684e6f5eb787b05ffedaf3c3ba"
+    },
+    {
+      "id": "2612.13615",
+      "url": "https://arxiv.org/abs/2612.13615",
+      "title": "Bayesian Positionwise Testing for Partial Rankings: Landslide or Photo Finish at the Ballon d'Or?",
+      "abstract": "The 2025 Ballon d'Or was decided by 321 points and the 2026 edition, under identical rules and jury size, by 28. Points tables cannot show whether the jury became divided or split only over the winner. Answering this requires comparing partial rankings across editions with different nominees and journalists who differ in how closely they follow the consensus. We propose a Bayesian hierarchical generalized Mallows model that represents each ballot as stagewise deviations from an edition-specific consensus, so that agreement is measured by ballot position rather than by nominee and is comparable across editions. An outside category accommodates unranked nominees, conformity effects absorb atypical ballots, and spike-and-slab contrasts yield a global Bayes factor and position-level inclusion probabilities with false-discovery control. We establish normalization, relabeling invariance and a scale equivalence between agreement and conformity. Applied to all 200 published ballots, the model shows that agreement over the winner fell by about 20 percentage points, changes at positions three to six were probably below ten points, and journalists backing different winners did not disagree more than expected about the rest of the ballot. The 2026 photo finish reflects a dispute over the top of the ballot, not a divided jury.",
+      "authors": "Guanyu Hu, Xiao Wang",
+      "categories": [
+        "stat.AP",
+        "stat.ME"
+      ],
+      "announce_type": "cross",
+      "source_date": "Wed, 09 Dec 2026 00:00:00 -0500",
+      "first_seen": "2026-12-09T22:48:23+00:00",
+      "last_seen": "2026-12-09T22:48:23+00:00",
+      "ranking": {
+        "score": 0,
+        "rule_score": 0,
+        "method": "rules",
+        "keywords": [],
+        "preferred_authors": [],
+        "topics": [],
+        "lower_priority": [],
+        "summary": "",
+        "reason": "Matched topics: none; keyword matches: 0; preferred authors: 0."
+      },
+      "ranking_key": "a5a094ea8852544b9f44128bb4e2574c14e79f6b70ad10f11be8bffdf7c687a6"
     }
   ],
   "status": {
-    "last_success": "2026-12-08T19:49:59+00:00",
+    "last_success": "2026-12-09T22:48:23+00:00",
     "warnings": []
   }
 }
